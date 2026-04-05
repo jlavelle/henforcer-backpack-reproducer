@@ -1,0 +1,7 @@
+#+title: henforcer-backpack-reproducer
+
+Reproduces a henforcer bug that prevents using qualification rules for importing signatures when the component with the signature also exposes Haskell modules that is consumed downstream.
+
+Run ~./scripts/build~ to reproduce.
+
+Tested with GHC 9.10.3, cabal 3.12.1.0, and henforcer 1.0.0.0.

@@ -1,0 +1,7 @@
+[forAnyModule]
+allowedOpenUnaliasedImports = 1
+
+[[forAnyModule.allowedQualifications]]
+module = "Signature"
+[[forAnyModule.allowedQualifications.importScheme]]
+qualified = { qualifiedPost = true }

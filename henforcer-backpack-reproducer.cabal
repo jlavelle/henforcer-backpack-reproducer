@@ -1,0 +1,35 @@
+cabal-version: 3.0
+name: henforcer-backpack-reproducer
+version: 0.1.0.0
+license: MIT
+author: Nebula Lavelle
+maintainer: nebula@franticdream.xyz
+copyright: 2026 Nebula Lavelle
+build-type: Simple
+
+common foundation
+  build-depends:
+    base >4.20 && <5,
+    henforcer,
+  ghc-options:
+    -fplugin Henforcer
+    -fwrite-ide-info
+    -hiedir=.hie
+  default-language: GHC2024
+
+library signature
+  import: foundation
+  signatures: Signature
+  exposed-modules:
+    Signature.Dummy
+  hs-source-dirs: signature
+  default-language: GHC2024
+
+library consumer
+  import: foundation
+  exposed-modules:
+    Consumer
+  hs-source-dirs: consumer
+  build-depends:
+    henforcer-backpack-reproducer:signature,
+  default-language: GHC2024
