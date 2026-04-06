@@ -1,1 +1,7 @@
 packages: .
+
+source-repository-package
+    type: git
+    location: https://github.com/flipstone/henforcer
+    tag: e51f6d7b90866393d832f4c52f152d623fb4300a
+
